@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="Page-1" id="jQsrb3ZLb3KOR-BqynbI">
+    <mxGraphModel dx="1852" dy="792" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="a4_39XyU6O57Es-Tkw9F-5" value="Vertical Container" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="40" width="760" height="850" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_39XyU6O57Es-Tkw9F-2" value="&lt;font size=&quot;3&quot;&gt;input (nhập dữ liệu)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF8000;" vertex="1" parent="a4_39XyU6O57Es-Tkw9F-5">
+          <mxGeometry x="40" y="60" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_39XyU6O57Es-Tkw9F-3" value="&lt;font size=&quot;3&quot;&gt;process(xử lí dữ liệu)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF8000;" vertex="1" parent="a4_39XyU6O57Es-Tkw9F-5">
+          <mxGeometry x="460" y="60" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_39XyU6O57Es-Tkw9F-4" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;+ Nhập sản phẩm cần mua&lt;/font&gt;&lt;div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font size=&quot;3&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp;+ thêm vào giỏ hàng&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font size=&quot;3&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp;+ Diền thông tin cá nhân&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;font size=&quot;3&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp;+ Chọn phương thức thanh toán&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF99CC;" vertex="1" parent="a4_39XyU6O57Es-Tkw9F-5">
+          <mxGeometry x="40" y="140" width="250" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_39XyU6O57Es-Tkw9F-6" value="&lt;div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&amp;nbsp; &amp;nbsp;+ Kiểm tra lượng hàng còn trong kho&lt;/font&gt;&lt;/span&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;&amp;nbsp; &amp;nbsp;+ Tính tổng tiền hàng&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;&amp;nbsp; &amp;nbsp;+ Kiểm tra mã giảm giá xem hợp lệ không&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;&amp;nbsp; &amp;nbsp;+ Xuất đơn hàng&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;&amp;nbsp; &amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF99CC;" vertex="1" parent="a4_39XyU6O57Es-Tkw9F-5">
+          <mxGeometry x="455" y="140" width="250" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_39XyU6O57Es-Tkw9F-7" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Lưu trữ (storage)&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF8000;" vertex="1" parent="a4_39XyU6O57Es-Tkw9F-5">
+          <mxGeometry x="40" y="450" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_39XyU6O57Es-Tkw9F-8" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;output( Xuất dữ liệu )&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF8000;" vertex="1" parent="a4_39XyU6O57Es-Tkw9F-5">
+          <mxGeometry x="455" y="450" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_39XyU6O57Es-Tkw9F-9" value="&lt;div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;+ Lưu thông tin đơn hàng&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;+ Lưu thông tin khách hàng&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;+ Lưu lại số lượng sản phẩm còn trong kho&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF99CC;" vertex="1" parent="a4_39XyU6O57Es-Tkw9F-5">
+          <mxGeometry x="40" y="540" width="250" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_39XyU6O57Es-Tkw9F-10" value="&lt;div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;+ Hiển thị đơn hàng được đặt thành công&lt;/font&gt;&lt;/span&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;+ Xuất hóa đơn cho nhân viên&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font size=&quot;3&quot;&gt;+ Hiển thị tình trang, vị trí đơn hàng&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF99CC;" vertex="1" parent="a4_39XyU6O57Es-Tkw9F-5">
+          <mxGeometry x="455" y="540" width="250" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_39XyU6O57Es-Tkw9F-13" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#FF0000;" edge="1" parent="a4_39XyU6O57Es-Tkw9F-5" source="a4_39XyU6O57Es-Tkw9F-4" target="a4_39XyU6O57Es-Tkw9F-6">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="240" y="285" as="sourcePoint" />
+            <mxPoint x="360.71067811865476" y="275" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a4_39XyU6O57Es-Tkw9F-14" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#FF0000;" edge="1" parent="a4_39XyU6O57Es-Tkw9F-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="290" y="650" as="sourcePoint" />
+            <mxPoint x="455" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a4_39XyU6O57Es-Tkw9F-12" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=1;entryY=0;entryDx=0;entryDy=0;fillColor=#FF0000;" edge="1" parent="1" target="a4_39XyU6O57Es-Tkw9F-9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="510" y="450" as="sourcePoint" />
+            <mxPoint x="570" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
